@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'timer-rack')!;
@@ -15,6 +16,24 @@ const duoShots = [
 	['2-finished', 'iPhone Duo opened out: one glass finished, two running.'],
 	['3-empty', 'iPhone Duo opened out: four glasses ready to set.'],
 ];
+
+const phone = shots.map(([file, alt]) => ({
+	id: `shot-${file}`,
+	src: `/apps/timer-rack/${file}-b7.jpg`,
+	large: `/apps/timer-rack/${file}-b7-lg.jpg`,
+	alt,
+	size: [480, 1044] as [number, number],
+	largeSize: [828, 1800] as [number, number],
+}));
+
+const duo = duoShots.map(([file, alt]) => ({
+	id: `shot-duo-${file}`,
+	src: `/apps/timer-rack/duo-${file}-b7.jpg`,
+	large: `/apps/timer-rack/duo-${file}-b7-lg.jpg`,
+	alt,
+	size: [1044, 734] as [number, number],
+	largeSize: [1800, 1266] as [number, number],
+}));
 ---
 
 <Base title={app.name} description="Dinner in the oven, play time, a call to return: give each its own hourglass and see what’s left on all of them at a glance.">
@@ -30,26 +49,10 @@ const duoShots = [
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<ul role="list">
-		{
-			shots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/timer-rack/${file}-b7.jpg`} alt={alt} width="480" height="1044" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={phone} />
 
 	<p><small>On an unfolded phone the same four glasses fill the wider screen.</small></p>
-	<ul role="list">
-		{
-			duoShots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/timer-rack/duo-${file}-b7.jpg`} alt={alt} width="1044" height="734" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={duo} />
 
 	<p><a href="/apps/timer-rack/support/">Support</a> · <a href="/apps/timer-rack/privacy/">Privacy policy</a></p>
 </Base>

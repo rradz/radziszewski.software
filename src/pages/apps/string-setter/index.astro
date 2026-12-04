@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'string-setter')!;
@@ -18,6 +19,24 @@ const duoShots = [
 	['3-over', 'iPhone Duo opened out: the D string sharp, Looser lit.'],
 	['4-chromatic', 'iPhone Duo opened out: the chromatic tuner.'],
 ];
+
+const phone = shots.map(([file, alt]) => ({
+	id: `shot-${file}`,
+	src: `/apps/string-setter/${file}-b8.jpg`,
+	large: `/apps/string-setter/${file}-b8-lg.jpg`,
+	alt,
+	size: [480, 1044] as [number, number],
+	largeSize: [828, 1800] as [number, number],
+}));
+
+const duo = duoShots.map(([file, alt]) => ({
+	id: `shot-duo-${file}`,
+	src: `/apps/string-setter/duo-${file}-b8.jpg`,
+	large: `/apps/string-setter/duo-${file}-b8-lg.jpg`,
+	alt,
+	size: [1044, 734] as [number, number],
+	largeSize: [1800, 1266] as [number, number],
+}));
 ---
 
 <Base title={app.name} description="Tuning made obvious. Tap a peg, pluck the string and turn it the way the screen says, however far out of tune it starts.">
@@ -41,26 +60,10 @@ const duoShots = [
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<ul role="list">
-		{
-			shots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/string-setter/${file}-b8.jpg`} alt={alt} width="480" height="1044" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={phone} />
 
 	<p><small>On iPhone Duo opened out, every tuning is listed beside the guitar.</small></p>
-	<ul role="list">
-		{
-			duoShots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/string-setter/duo-${file}-b8.jpg`} alt={alt} width="1044" height="734" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={duo} />
 
 	<h2>Details</h2>
 	<dl>

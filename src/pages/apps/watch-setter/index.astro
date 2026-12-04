@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'watch-setter')!;
@@ -10,6 +11,15 @@ const shots = [
 	['3-gmt-zone', 'Choosing the zone for the GMT hand.'],
 	['4-quickset', 'The warning shown while the date wheel is engaged.'],
 ];
+
+const phone = shots.map(([file, alt]) => ({
+	id: `shot-${file}`,
+	src: `/apps/watch-setter/${file}-b6.jpg`,
+	large: `/apps/watch-setter/${file}-b6-lg.jpg`,
+	alt,
+	size: [480, 1044] as [number, number],
+	largeSize: [828, 1800] as [number, number],
+}));
 ---
 
 <Base title={app.name} description="One screen for setting a mechanical watch: when to push the crown in, what to set, and every calendar, GMT and moon-phase value.">
@@ -26,15 +36,7 @@ const shots = [
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<ul role="list">
-		{
-			shots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/watch-setter/${file}-b6.jpg`} alt={alt} width="480" height="1044" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={phone} />
 
 	<h2>Details</h2>
 	<dl>

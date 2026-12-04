@@ -240,3 +240,73 @@ main:has(#references:target) a[href='#references'],
 main:has(#contact:target) a[href='#contact'] {
 	border-bottom-color: var(--fg);
 }
+
+/* Galleries without JavaScript: the strip snaps shot by shot, and a shot opens a full-screen popover of them all,
+   full size, that also snaps (see components/Gallery.astro). */
+
+ul.gallery {
+	scroll-snap-type: x mandatory;
+}
+
+ul.gallery li {
+	scroll-snap-align: start;
+}
+
+ul.gallery button,
+ul.lightbox button {
+	display: block;
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: zoom-in;
+}
+
+ul.lightbox {
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	list-style: none;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	overscroll-behavior: contain;
+	scrollbar-width: none;
+	background: rgb(255 255 255 / 0.96);
+}
+
+ul.lightbox:popover-open {
+	display: flex;
+}
+
+html:has(ul.lightbox:popover-open) {
+	overflow: hidden;
+}
+
+ul.lightbox li {
+	flex: none;
+	width: 100%;
+	margin: 0;
+	scroll-snap-align: center;
+	outline: none;
+}
+
+ul.lightbox button {
+	display: grid;
+	place-items: center;
+	width: 100%;
+	height: 100%;
+	cursor: zoom-out;
+}
+
+ul.lightbox img {
+	max-width: 94vw;
+	max-height: 92dvh;
+	width: auto;
+	height: auto;
+	border: 1px solid var(--rule);
+	border-radius: 2.5rem;
+}

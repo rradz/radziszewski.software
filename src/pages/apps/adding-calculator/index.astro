@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'adding-calculator')!;
@@ -19,6 +20,24 @@ const duoShots = [
 	['4-long', 'iPhone Duo opened out: a long column.'],
 	['5-empty', 'iPhone Duo opened out: the empty column.'],
 ];
+
+const phone = shots.map(([file, alt]) => ({
+	id: `shot-${file}`,
+	src: `/apps/adding-calculator/${file}-b4.jpg`,
+	large: `/apps/adding-calculator/${file}-b4-lg.jpg`,
+	alt,
+	size: [480, 1044] as [number, number],
+	largeSize: [828, 1800] as [number, number],
+}));
+
+const duo = duoShots.map(([file, alt]) => ({
+	id: `shot-duo-${file}`,
+	src: `/apps/adding-calculator/duo-${file}-b4.jpg`,
+	large: `/apps/adding-calculator/duo-${file}-b4-lg.jpg`,
+	alt,
+	size: [1044, 734] as [number, number],
+	largeSize: [1800, 1266] as [number, number],
+}));
 ---
 
 <Base title={app.name} description="Did that one go in? Add up a bill or a basket and see every number you entered, in a column, with the total underneath. Nothing to miss, nothing to redo.">
@@ -44,26 +63,10 @@ const duoShots = [
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<ul role="list">
-		{
-			shots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/adding-calculator/${file}-b4.jpg`} alt={alt} width="480" height="1044" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={phone} />
 
 	<p><small>On an unfolded phone the column sits on the left and the keypad on the right.</small></p>
-	<ul role="list">
-		{
-			duoShots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/adding-calculator/duo-${file}-b4.jpg`} alt={alt} width="1044" height="734" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={duo} />
 
 	<p><a href="/apps/adding-calculator/support/">Support</a> · <a href="/apps/adding-calculator/privacy/">Privacy policy</a></p>
 </Base>

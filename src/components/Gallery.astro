@@ -1,0 +1,40 @@
+---
+// A strip of screenshots. Each opens a full-screen popover holding every shot full size, with its own shot focused,
+// so arrow keys and swipes move along them, Esc closes it, and so does a tap. Without JavaScript a popover can't be
+// told which shot to show, hence one popover per shot.
+interface Shot {
+	id: string;
+	src: string;
+	large: string;
+	alt: string;
+	size: [number, number];
+	largeSize: [number, number];
+}
+
+const { shots } = Astro.props as { shots: Shot[] };
+---
+
+<ul role="list" class="gallery">
+	{
+		shots.map((shot) => (
+			<li>
+				<button type="button" popovertarget={shot.id}>
+					<img src={shot.src} alt={shot.alt} width={shot.size[0]} height={shot.size[1]} loading="lazy">
+				</button>
+			</li>
+		))
+	}
+</ul>
+{
+	shots.map((open) => (
+		<ul popover class="lightbox" id={open.id}>
+			{shots.map((shot) => (
+				<li tabindex="-1" autofocus={shot === open}>
+					<button type="button" popovertarget={open.id} popovertargetaction="hide" aria-label="Close">
+						<img src={shot.large} alt={shot.alt} width={shot.largeSize[0]} height={shot.largeSize[1]} loading="lazy">
+					</button>
+				</li>
+			))}
+		</ul>
+	))
+}

@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'bare-page')!;
@@ -19,6 +20,24 @@ const duoShots = [
 	['4-dark', 'iPhone Duo opened out, dark mode.'],
 	['5-empty', 'iPhone Duo opened out: the empty page.'],
 ];
+
+const phone = shots.map(([file, alt]) => ({
+	id: `shot-${file}`,
+	src: `/apps/bare-page/${file}-b12.jpg`,
+	large: `/apps/bare-page/${file}-b12-lg.jpg`,
+	alt,
+	size: [480, 1044] as [number, number],
+	largeSize: [828, 1800] as [number, number],
+}));
+
+const duo = duoShots.map(([file, alt]) => ({
+	id: `shot-duo-${file}`,
+	src: `/apps/bare-page/duo-${file}-b12.jpg`,
+	large: `/apps/bare-page/duo-${file}-b12-lg.jpg`,
+	alt,
+	size: [1044, 734] as [number, number],
+	largeSize: [1800, 1266] as [number, number],
+}));
 ---
 
 <Base title={app.name} description="One page for the small stuff. Open it, tap +, write. No folders, no titles, no list of notes.">
@@ -34,26 +53,10 @@ const duoShots = [
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<ul role="list">
-		{
-			shots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/bare-page/${file}-b12.jpg`} alt={alt} width="480" height="1044" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={phone} />
 
 	<p><small>On an unfolded phone the lines take turns left and right, and you write in place.</small></p>
-	<ul role="list">
-		{
-			duoShots.map(([file, alt]) => (
-				<li>
-					<img src={`/apps/bare-page/duo-${file}-b12.jpg`} alt={alt} width="1044" height="734" loading="lazy">
-				</li>
-			))
-		}
-	</ul>
+	<Gallery shots={duo} />
 
 	<p><a href="/apps/bare-page/support/">Support</a> · <a href="/apps/bare-page/privacy/">Privacy policy</a></p>
 </Base>
