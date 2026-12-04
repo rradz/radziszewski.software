@@ -7,16 +7,18 @@ const app = apps.find((a) => a.slug === 'watch-setter')!;
 
 const shots = [
 	['1-main', 'The whole screen on a paper dial: the countdown, the time to set, date, day, month, year, GMT hour and moon phase.'],
-	['2-gmt-moon', 'The dark dial, midnight with gold values: the GMT hand’s hour in New York and the moon disc’s clicks from full and new.'],
+	['2-gmt-moon', 'The GMT hand’s hour in New York and the moon disc’s clicks past full and new moon.'],
 	['3-quickset', 'Late evening: the date quickset line in red, Avoid until 3 AM.'],
 	['4-now', 'The countdown at zero: Now, the moment to push the crown in.'],
+	['5-dark', 'The same screen in dark mode: a midnight dial with gold values.'],
 ];
 
 const duoShots = [
 	['1-main', 'iPhone Duo opened out: the countdown on the left, every value on the right.'],
-	['2-gmt-moon', 'iPhone Duo opened out: the dark dial, with the GMT hand on New York.'],
+	['2-gmt-moon', 'iPhone Duo opened out: the GMT hand on New York.'],
 	['3-quickset', 'iPhone Duo opened out: the date quickset line in red, Avoid until 3 AM.'],
 	['4-now', 'iPhone Duo opened out: the countdown at zero, Now.'],
+	['5-dark', 'iPhone Duo opened out: the midnight dial in dark mode.'],
 ];
 
 const phone = shots.map(([file, alt]) => ({
@@ -38,15 +40,15 @@ const duo = duoShots.map(([file, alt]) => ({
 }));
 ---
 
-<Base title={app.name} description="For mechanical watch owners. Set any watch from one screen: time, date, day, GMT and moon phase, whatever your watch has.">
+<Base title={app.name} description="For mechanical watch owners. Every complication, set from one screen: the time to the minute, the full calendar, the GMT hand and the moonphase.">
 	<h1>{app.name}</h1>
 	<p>
 		<img src="/apps/watch-setter/icon-b10.png" alt="" width="96" height="96">
 	</p>
-	<p>Watch Setter is a setting utility for mechanical watch owners.</p>
+	<p>Watch Setter is a setting companion for mechanical watch owners.</p>
 	<p>
-		Set any watch from one screen. Time, date, day, month, year, GMT hand, moon phase: whatever complications yours
-		has, every value you need is right there.
+		Every complication, set from one screen. Hours and minutes, date, day, month, year, GMT hand, moonphase:
+		whatever your watch carries, its correct reading is in front of you.
 	</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
@@ -58,12 +60,12 @@ const duo = duoShots.map(([file, alt]) => ({
 	<Gallery shots={duo} />
 
 	<dl>
-		<dt>The time</dt>
-		<dd>A countdown to push the crown in, with haptic taps on the last seconds, and the time to set the hands to. The clock is checked against Apple’s time server.</dd>
-		<dt>Calendar, GMT and moon</dt>
-		<dd>Date, day, month and year; the GMT hand’s hour in any zone, on a 24-hour scale; how many clicks the moon disc is from new or full moon, for either hemisphere.</dd>
+		<dt>Time</dt>
+		<dd>A countdown to the next full minute and the time to set the hands to. Push the crown in at zero; haptic taps mark the final seconds. The clock is checked against Apple’s time server.</dd>
+		<dt>Calendar, GMT and moonphase</dt>
+		<dd>The date, day, month and year; the hour for the 24-hour hand, in any time zone; the number of clicks past the last new or full moon, for either hemisphere.</dd>
 		<dt>Quickset</dt>
-		<dd>A warning while the date wheel is engaged, between 9 PM and 3 AM, and quicksetting could damage the movement.</dd>
+		<dd>A warning through the danger zone, 9 PM to 3 AM, when the date change is engaged and a quick correction can damage the movement.</dd>
 	</dl>
 
 	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
