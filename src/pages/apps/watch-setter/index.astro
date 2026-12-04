@@ -6,31 +6,31 @@ import { apps } from '../../../data/apps';
 const app = apps.find((a) => a.slug === 'watch-setter')!;
 
 const shots = [
-	['1-main', 'The main screen: countdown, time to set, date, day, month, year, GMT hour and moon phase.'],
-	['2-now', 'The countdown reaching zero.'],
-	['3-gmt-zone', 'Choosing the zone for the GMT hand.'],
-	['4-quickset', 'The warning shown while the date wheel is engaged.'],
+	['1-main', 'The whole screen on a paper dial: the countdown, the time to set, date, day, month, year, GMT hour and moon phase.'],
+	['2-gmt-moon', 'The dark dial, midnight with gold values: the GMT hand’s hour in New York and the moon disc’s clicks from full and new.'],
+	['3-quickset', 'Late evening: the date quickset line in red, Avoid until 3 AM.'],
+	['4-now', 'The countdown at zero: Now, the moment to push the crown in.'],
 ];
 
 const phone = shots.map(([file, alt]) => ({
 	id: `shot-${file}`,
-	src: `/apps/watch-setter/${file}-b6.jpg`,
-	large: `/apps/watch-setter/${file}-b6-lg.jpg`,
+	src: `/apps/watch-setter/${file}-b10.jpg`,
+	large: `/apps/watch-setter/${file}-b10-lg.jpg`,
 	alt,
 	size: [480, 1044] as [number, number],
 	largeSize: [828, 1800] as [number, number],
 }));
 ---
 
-<Base title={app.name} description="One screen for setting a mechanical watch: when to push the crown in, what to set, and every calendar, GMT and moon-phase value.">
+<Base title={app.name} description="For mechanical watch owners. Set any watch from one screen: time, date, day, GMT and moon phase, whatever your watch has.">
 	<h1>{app.name}</h1>
 	<p>
-		<img src="/apps/watch-setter/icon-b6.png" alt="" width="96" height="96">
+		<img src="/apps/watch-setter/icon-b10.png" alt="" width="96" height="96">
 	</p>
+	<p>Watch Setter is a setting utility for mechanical watch owners.</p>
 	<p>
-		One screen for setting a mechanical watch. It counts down to the next minute, tells you what to set the hands
-		to, and gives the date, day, month, year, GMT hour and moon-phase clicks your watch needs. Open it, set the
-		watch, close it.
+		Set any watch from one screen. Time, date, day, month, year, GMT hand, moon phase: whatever complications yours
+		has, every value you need is right there.
 	</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
@@ -38,17 +38,16 @@ const phone = shots.map(([file, alt]) => ({
 
 	<Gallery shots={phone} />
 
-	<h2>Details</h2>
 	<dl>
-		<dt>Countdown</dt>
-		<dd>Light taps on the last three seconds, a buzz and a tick at zero. The clock is checked against Apple’s time server.</dd>
+		<dt>The time</dt>
+		<dd>A countdown to push the crown in, with haptic taps on the last seconds, and the time to set the hands to. The clock is checked against Apple’s time server.</dd>
 		<dt>Calendar, GMT and moon</dt>
-		<dd>Date, day, month and year; the hour on a 24-hour scale in any zone; how many clicks to advance the moon disc, for either hemisphere.</dd>
-		<dt>Date quickset warning</dt>
-		<dd>Tells you when the date wheel is engaged, between 9 PM and 3 AM, and quicksetting could damage the movement.</dd>
-		<dt>Nothing collected</dt>
-		<dd>No accounts, no analytics, no ads.</dd>
+		<dd>Date, day, month and year; the GMT hand’s hour in any zone, on a 24-hour scale; how many clicks the moon disc is from new or full moon, for either hemisphere.</dd>
+		<dt>Quickset</dt>
+		<dd>A warning while the date wheel is engaged, between 9 PM and 3 AM, and quicksetting could damage the movement.</dd>
 	</dl>
+
+	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
 
 	<p><a href="/apps/watch-setter/support/">Support</a> · <a href="/apps/watch-setter/privacy/">Privacy policy</a></p>
 </Base>

@@ -10,7 +10,7 @@ export const apps: App[] = [
 	{
 		slug: 'watch-setter',
 		name: 'Watch Setter',
-		tagline: 'Set a mechanical watch to the second.',
+		tagline: 'Set any watch from one screen.',
 		appStoreUrl: 'https://apps.apple.com/app/id6825334623',
 	},
 	{
