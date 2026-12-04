@@ -12,6 +12,13 @@ const shots = [
 	['4-now', 'The countdown at zero: Now, the moment to push the crown in.'],
 ];
 
+const duoShots = [
+	['1-main', 'iPhone Duo opened out: the countdown on the left, every value on the right.'],
+	['2-gmt-moon', 'iPhone Duo opened out: the dark dial, with the GMT hand on New York.'],
+	['3-quickset', 'iPhone Duo opened out: the date quickset line in red, Avoid until 3 AM.'],
+	['4-now', 'iPhone Duo opened out: the countdown at zero, Now.'],
+];
+
 const phone = shots.map(([file, alt]) => ({
 	id: `shot-${file}`,
 	src: `/apps/watch-setter/${file}-b10.jpg`,
@@ -19,6 +26,15 @@ const phone = shots.map(([file, alt]) => ({
 	alt,
 	size: [480, 1044] as [number, number],
 	largeSize: [828, 1800] as [number, number],
+}));
+
+const duo = duoShots.map(([file, alt]) => ({
+	id: `shot-duo-${file}`,
+	src: `/apps/watch-setter/duo-${file}-b10.jpg`,
+	large: `/apps/watch-setter/duo-${file}-b10-lg.jpg`,
+	alt,
+	size: [1044, 734] as [number, number],
+	largeSize: [1800, 1266] as [number, number],
 }));
 ---
 
@@ -37,6 +53,9 @@ const phone = shots.map(([file, alt]) => ({
 	</p>
 
 	<Gallery shots={phone} />
+
+	<p><small>On an unfolded phone the countdown and the values sit side by side.</small></p>
+	<Gallery shots={duo} />
 
 	<dl>
 		<dt>The time</dt>
