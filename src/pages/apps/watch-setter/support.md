@@ -12,7 +12,7 @@ Watch Setter is a single screen for setting a mechanical watch.
 shown under **Set to**, and push the crown in when the dial reads **Now** and the phone
 buzzes.
 
-**Date, Day, Month, Year** are the values for the watch's calendar windows.
+**Date, Day, Month, Year** are the values for the watch's calendar windows. The small figure beside the year is its place in the leap-year cycle, from 1 to 4 (4 is a leap year), for a perpetual calendar's leap-year indicator.
 
 **GMT** shows the hour for a 24-hour GMT hand in the zone of your choice. Tap it to pick
 another zone.

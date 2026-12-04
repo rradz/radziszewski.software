@@ -23,8 +23,8 @@ const duoShots = [
 
 const phone = shots.map(([file, alt]) => ({
 	id: `shot-${file}`,
-	src: `/apps/watch-setter/${file}-b10.jpg`,
-	large: `/apps/watch-setter/${file}-b10-lg.jpg`,
+	src: `/apps/watch-setter/${file}-b11.jpg`,
+	large: `/apps/watch-setter/${file}-b11-lg.jpg`,
 	alt,
 	size: [480, 1044] as [number, number],
 	largeSize: [828, 1800] as [number, number],
@@ -32,8 +32,8 @@ const phone = shots.map(([file, alt]) => ({
 
 const duo = duoShots.map(([file, alt]) => ({
 	id: `shot-duo-${file}`,
-	src: `/apps/watch-setter/duo-${file}-b10.jpg`,
-	large: `/apps/watch-setter/duo-${file}-b10-lg.jpg`,
+	src: `/apps/watch-setter/duo-${file}-b11.jpg`,
+	large: `/apps/watch-setter/duo-${file}-b11-lg.jpg`,
 	alt,
 	size: [1044, 734] as [number, number],
 	largeSize: [1800, 1266] as [number, number],
@@ -63,7 +63,7 @@ const duo = duoShots.map(([file, alt]) => ({
 		<dt>Time</dt>
 		<dd>A countdown to the next full minute and the time to set the hands to. Push the crown in at zero; haptic taps mark the final seconds. The clock is checked against Apple’s time server.</dd>
 		<dt>Calendar, GMT and moonphase</dt>
-		<dd>The date, day, month and year; the hour for the 24-hour hand, in any time zone; the number of clicks past the last new or full moon, for either hemisphere.</dd>
+		<dd>The date, day, month and year, with the year’s place in the leap-year cycle for a perpetual calendar; the hour for the 24-hour hand, in any time zone; the number of clicks past the last new or full moon, for either hemisphere.</dd>
 		<dt>Quickset</dt>
 		<dd>A warning through the danger zone, 9 PM to 3 AM, when the date change is engaged and a quick correction can damage the movement.</dd>
 	</dl>
