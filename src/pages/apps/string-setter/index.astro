@@ -1,79 +1,37 @@
 ---
+// The words are the App Store listing's (../apps/<App>/AppStore/PITCH.md): subtitle, then the description, its pitch
+// line in bold. Change them there first.
 import Base from '../../../layouts/Base.astro';
-import Gallery from '../../../components/Gallery.astro';
+import Screenshots from '../../../components/Screenshots.astro';
+import Manual from '../../../components/Manual.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'string-setter')!;
-
-const shots = [
-	['1-in-tune', 'The low E string in tune: the note is green.'],
-	['2-under', 'The A string flat: Tighter lights up.'],
-	['3-over', 'The D string sharp: Looser lights up.'],
-	['4-tunings', 'The tuning menu, with Drop D chosen.'],
-	['5-chromatic', 'The chromatic tuner naming the note played, flat or sharp.'],
-];
-
-const duoShots = [
-	['1-in-tune', 'iPhone Duo opened out, with every tuning listed beside the guitar: the low E string in tune.'],
-	['2-under', 'iPhone Duo opened out: the A string flat, Tighter lit.'],
-	['3-over', 'iPhone Duo opened out: the D string sharp, Looser lit.'],
-	['4-chromatic', 'iPhone Duo opened out: the chromatic tuner.'],
-];
-
-const phone = shots.map(([file, alt]) => ({
-	id: `shot-${file}`,
-	src: `/apps/string-setter/${file}-b8.jpg`,
-	large: `/apps/string-setter/${file}-b8-lg.jpg`,
-	alt,
-	size: [480, 1044] as [number, number],
-	largeSize: [828, 1800] as [number, number],
-}));
-
-const duo = duoShots.map(([file, alt]) => ({
-	id: `shot-duo-${file}`,
-	src: `/apps/string-setter/duo-${file}-b8.jpg`,
-	large: `/apps/string-setter/duo-${file}-b8-lg.jpg`,
-	alt,
-	size: [1044, 734] as [number, number],
-	largeSize: [1800, 1266] as [number, number],
-}));
 ---
 
-<Base title={app.name} description="Tuning made obvious. Tap a peg, pluck the string and turn it the way the screen says, however far out of tune it starts.">
+<Base title={app.name} description="The easy way to tune any guitar. Tap a peg, pluck the string and turn it the way the screen says, however far out it starts.">
 	<h1>{app.name}</h1>
+	<p class="subtitle">{app.subtitle}</p>
 	<p>
 		<img src="/apps/string-setter/icon-b8.png" alt="" width="96" height="96">
 	</p>
-	<p>String Setter makes tuning a guitar obvious, even if you’ve never done it before.</p>
-	<p>
-		The screen is laid out like your guitar’s headstock, with each peg where it sits on the guitar, so you always know
-		which one you’re turning. Tap a peg and the string lights up from that peg to the sound hole. Pluck it and the
-		screen tells you which way to turn: tighter or looser. When the string is in tune, the note turns green and your
-		phone taps once.
-	</p>
-	<p>
-		Every string is tuned to its exact pitch, so however far out of tune it starts, the screen knows which way you
-		need to turn and keeps telling you, tighter or looser, until you’re there. If what you play is far from the
-		target, it shows which note it actually hears.
-	</p>
+	<p>String Setter is a guitar tuner for beginners.</p>
+	<p><strong>The easy way to tune any guitar.</strong> Every string is tuned to its exact pitch, not just the nearest note, so new strings or a guitar that’s sat for months are no harder than a quick touch-up.</p>
+	<ul>
+		<li>The screen looks like your guitar’s headstock: tap the peg you’re holding.</li>
+		<li>Pluck the string and turn the way it says, Tighter or Looser, until the note turns green and your phone taps once.</li>
+		<li>Way off? It tells you which note it actually heard.</li>
+	</ul>
+	<p>Standard, Drop D, half and full step down, open tunings and DADGAD, plus a chromatic tuner under the bridge.</p>
+	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<Gallery shots={phone} />
+	<Screenshots app="string-setter">On iPhone Duo opened out, every tuning is listed beside the guitar.</Screenshots>
 
-	<p><small>On iPhone Duo opened out, every tuning is listed beside the guitar.</small></p>
-	<Gallery shots={duo} />
-
-	<h2>Details</h2>
-	<dl>
-		<dt>Tunings</dt>
-		<dd>Standard, half and full step down, Drop D and C, Open E, D and G, and DADGAD.</dd>
-		<dt>Chromatic</dt>
-		<dd>For anything else, tap the bridge for a standard chromatic tuner that names any note you play.</dd>
-		<dt>Privacy</dt>
-		<dd>Sound is analysed on your phone as it arrives. Nothing is recorded or sent anywhere.</dd>
-	</dl>
+	<h2>Manual</h2>
+	<Manual app="string-setter" />
 
 	<p><a href="/apps/string-setter/support/">Support</a> · <a href="/apps/string-setter/privacy/">Privacy policy</a></p>
 </Base>

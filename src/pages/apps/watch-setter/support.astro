@@ -1,0 +1,46 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Manual from '../../../components/Manual.astro';
+---
+
+<Base title="Watch Setter support" description="How to use Watch Setter, and how to get help.">
+	<h1>Watch Setter support</h1>
+	<p>Watch Setter is a single screen for setting a mechanical watch.</p>
+
+	<Manual app="watch-setter" />
+
+	<p>
+		<strong>Set in</strong> counts down to the next full minute. Pull the crown, set the hands to the time shown under
+		<strong>Set to</strong>, and push the crown in when the dial reads <strong>Now</strong>. Now comes a second before
+		the minute, so there is time to push the crown in and for the watch to start. The phone taps at 2 and at 1, then
+		buzzes and ticks on Now, so your eyes can stay on the watch.
+	</p>
+	<p>
+		The seconds are checked against Apple’s time server when the app opens. Without a connection it runs on the
+		phone’s clock as it is.
+	</p>
+	<p>
+		<strong>Date, Day, Month, Year</strong> are the values for the watch’s calendar windows. The small figure beside
+		the year is its place in the leap-year cycle, from 1 to 4 (4 is a leap year), for a perpetual calendar’s
+		leap-year indicator.
+	</p>
+	<p>
+		<strong>GMT</strong> shows the hour for a 24-hour GMT hand in the zone of your choice. Tap it to pick another
+		zone: twenty cities are listed, and the search at the bottom finds any other.
+	</p>
+	<p>
+		<strong>Moon</strong> shows how many clicks to advance a moon-phase disc from the new moon or the full moon,
+		whichever is nearer. Tap to switch between the northern and southern view.
+	</p>
+	<p>
+		<strong>Date quickset</strong> warns when the date mechanism of most watches is engaged (9 PM – 3 AM), when
+		quicksetting the date can damage the movement.
+	</p>
+	<p>The screen stays on while the app is open. Light or dark follows your phone’s setting.</p>
+
+	<p>Requires an iPhone with iOS 26 or later.</p>
+
+	<h2>Contact</h2>
+	<p>Questions or problems: <a href="mailto:rafal@radziszewski.software">rafal@radziszewski.software</a></p>
+	<p>See also the <a href="/apps/watch-setter/privacy/">privacy policy</a>.</p>
+</Base>

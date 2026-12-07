@@ -82,6 +82,16 @@ h1 {
 	letter-spacing: -0.01em;
 }
 
+h1:has(+ .subtitle) {
+	margin-bottom: 0.375rem;
+}
+
+.subtitle {
+	font-size: 1.125rem;
+	color: var(--mute);
+	margin-bottom: 1.5rem;
+}
+
 h2 {
 	font-size: 0.8125rem;
 	letter-spacing: 0.08em;
@@ -309,4 +319,70 @@ ul.lightbox img {
 	height: auto;
 	border: 1px solid var(--rule);
 	border-radius: 2.5rem;
+}
+
+/* The manual's pages are wide: one fills the strip at a time (see components/Manual.astro). */
+
+ul.gallery.wide li,
+ul.gallery.wide button {
+	width: 100%;
+}
+
+ul.gallery.wide img {
+	box-sizing: border-box;
+	width: 100%;
+	height: auto;
+	border-radius: 0.75rem;
+}
+
+ul.lightbox.wide img {
+	border-radius: 1rem;
+}
+
+/* Screenshots: the iPhone set or the iPhone Duo set, chosen with two radio buttons and no JavaScript
+   (see components/Screenshots.astro). The buttons look like the tabs above. */
+
+.shots fieldset {
+	display: flex;
+	gap: 0 1.5rem;
+	margin: 0 0 1rem;
+	padding: 0;
+	border: 0;
+	border-bottom: 1px solid var(--rule);
+	font-size: 0.9375rem;
+}
+
+.shots legend,
+.shots input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.shots label {
+	margin-bottom: -1px;
+	padding: 0.5rem 0;
+	border-bottom: 2px solid transparent;
+	cursor: pointer;
+}
+
+.shots label:hover {
+	border-bottom-color: var(--rule);
+}
+
+.shots label:has(:checked) {
+	border-bottom-color: var(--fg);
+}
+
+.shots label:has(:focus-visible) {
+	outline: 2px solid var(--fg);
+	outline-offset: 2px;
+}
+
+.shots:has(input[value='duo']:checked) > .phone,
+.shots:not(:has(input[value='duo']:checked)) > .duo {
+	display: none;
 }

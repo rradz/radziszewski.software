@@ -1,0 +1,51 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Manual from '../../../components/Manual.astro';
+---
+
+<Base title="Adding Calculator support" description="How to use Adding Calculator, and how to get help.">
+	<h1>Adding Calculator support</h1>
+	<p>
+		Adding Calculator adds up a column of numbers the way it’s done on paper, so you can see every figure you put in
+		and check the total against what’s in front of you.
+	</p>
+
+	<Manual app="adding-calculator" />
+
+	<p>
+		<strong>Put a number in:</strong> type it, then press <strong>+</strong>. It joins the column above the rule and
+		the total under the rule keeps up.
+	</p>
+	<p>
+		<strong>Subtract a number:</strong> <strong>±</strong> swaps the sign of what you’re typing; the − shows in the
+		margin, and <strong>+</strong> then puts the number in as a negative.
+	</p>
+	<p>
+		<strong>Fix a mistake:</strong> <strong>⌫</strong> takes back a digit while typing. <strong>C</strong> takes out
+		the line that’s lit: the newest one, until you touch another. <strong>AC</strong> clears everything.
+	</p>
+	<p>
+		<strong>The same number again:</strong> press <strong>+</strong> with nothing typed and the last line goes in
+		again. <strong>±</strong> with nothing typed flips the last line’s sign.
+	</p>
+	<p>
+		<strong>Split the total:</strong> type how many ways, then <strong>÷</strong>; one share shows under the total.
+		<strong>÷</strong> with nothing typed takes the split off. Shares are rounded up to the cent, so they always cover
+		the total.
+	</p>
+	<p>
+		<strong>Copy:</strong> the copy key takes the figure in orange: the total, or one share while it’s split. Touch
+		the grey figure to copy that one instead. It’s copied as plain digits, ready to paste.
+	</p>
+	<p>
+		When the column is longer than the screen it scrolls, and the edge with more lines beyond it fades. On an
+		unfolded phone the column sits on the left and the keypad on the right.
+	</p>
+	<p>The column is saved as you go and stays on your phone. Light or dark follows your phone’s setting.</p>
+
+	<p>Requires an iPhone with iOS 26 or later.</p>
+
+	<h2>Contact</h2>
+	<p>Questions or problems: <a href="mailto:rafal@radziszewski.software">rafal@radziszewski.software</a></p>
+	<p>See also the <a href="/apps/adding-calculator/privacy/">privacy policy</a>.</p>
+</Base>

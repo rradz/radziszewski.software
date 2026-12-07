@@ -1,58 +1,36 @@
 ---
+// The words are the App Store listing's (../apps/<App>/AppStore/PITCH.md): subtitle, then the description, its pitch
+// line in bold. Change them there first.
 import Base from '../../../layouts/Base.astro';
-import Gallery from '../../../components/Gallery.astro';
+import Screenshots from '../../../components/Screenshots.astro';
+import Manual from '../../../components/Manual.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'timer-rack')!;
-
-const shots = [
-	['1-rack', 'Three glasses running: amber 40 minutes, orange 20, red 30, with time left above each; the gold glass set to 5 minutes.'],
-	['2-finished', 'The amber glass finished at 9:38 AM while two others keep running.'],
-	['3-empty', 'Four glasses ready to set, at 1 minute, 5 minutes, 15 minutes and 1 hour.'],
-];
-
-const duoShots = [
-	['1-rack', 'iPhone Duo opened out: three glasses running, one ready to set.'],
-	['2-finished', 'iPhone Duo opened out: one glass finished, two running.'],
-	['3-empty', 'iPhone Duo opened out: four glasses ready to set.'],
-];
-
-const phone = shots.map(([file, alt]) => ({
-	id: `shot-${file}`,
-	src: `/apps/timer-rack/${file}-b7.jpg`,
-	large: `/apps/timer-rack/${file}-b7-lg.jpg`,
-	alt,
-	size: [480, 1044] as [number, number],
-	largeSize: [828, 1800] as [number, number],
-}));
-
-const duo = duoShots.map(([file, alt]) => ({
-	id: `shot-duo-${file}`,
-	src: `/apps/timer-rack/duo-${file}-b7.jpg`,
-	large: `/apps/timer-rack/duo-${file}-b7-lg.jpg`,
-	alt,
-	size: [1044, 734] as [number, number],
-	largeSize: [1800, 1266] as [number, number],
-}));
 ---
 
-<Base title={app.name} description="Dinner in the oven, play time, a call to return: give each its own hourglass and see what’s left on all of them at a glance.">
+<Base title={app.name} description="A timer for each pot. The oven, the pasta and the rice each get their own hourglass, and you see what’s left on all of them at a glance.">
 	<h1>{app.name}</h1>
+	<p class="subtitle">{app.subtitle}</p>
 	<p>
 		<img src="/apps/timer-rack/icon-b7.png" alt="" width="96" height="96">
 	</p>
-	<p>The oven needs 40 minutes. Your kid keeps asking how long until play time. You promised to call someone back in half an hour.</p>
-	<p>Timer Rack gives each of these its own hourglass, four side by side, so none of them has to live in your head. Drag the sand to set a time and tap to start. Anyone can see what’s left at a glance, even a child who can’t read a clock yet.</p>
-	<p>When one runs out, it rings with its own note and shows when it finished. With the app closed, a notification tells you which glass it was by its colour.</p>
-	<p>The screen stays on while a timer runs. Nothing is collected and nothing leaves the phone.</p>
+	<p>Timer Rack is four kitchen timers for home cooks.</p>
+	<p><strong>A timer for each pot.</strong> Give the oven, the pasta and the rice their own hourglass and see what’s left on all of them at a glance.</p>
+	<ul>
+		<li>Drag the sand to set a time, tap the glass to start.</li>
+		<li>When one runs out it rings, and the glass shows the time it finished.</li>
+		<li>The screen stays on while you cook. With the app closed, a notification names the glass by its colour.</li>
+	</ul>
+	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<Gallery shots={phone} />
+	<Screenshots app="timer-rack">On an unfolded phone the same four glasses fill the wider screen.</Screenshots>
 
-	<p><small>On an unfolded phone the same four glasses fill the wider screen.</small></p>
-	<Gallery shots={duo} />
+	<h2>Manual</h2>
+	<Manual app="timer-rack" />
 
 	<p><a href="/apps/timer-rack/support/">Support</a> · <a href="/apps/timer-rack/privacy/">Privacy policy</a></p>
 </Base>

@@ -1,0 +1,236 @@
+{
+	"watch-setter": [
+		{
+			"src": "/apps/watch-setter/manual-01-fbee4ead.webp",
+			"alt": "The idea: It shows the next minute and counts down to it. Set the hands to the time under Set to. Push the crown in when the count reaches Now."
+		},
+		{
+			"src": "/apps/watch-setter/manual-02-a91ab885.webp",
+			"alt": "Now: The phone taps at 2 and at 1, then buzzes and ticks on Now. Now comes a second before the minute, so there is time to push the crown in and for the watch to start. The taps let your eyes stay on the watch."
+		},
+		{
+			"src": "/apps/watch-setter/manual-03-2a5bbfff.webp",
+			"alt": "Calendar: Date, day, month and year. The small figure beside the year is its place in the leap cycle: 1 to 4, and 4 is the leap year."
+		},
+		{
+			"src": "/apps/watch-setter/manual-04-22665536.webp",
+			"alt": "GMT hand: The hour for a GMT hand. Tap the tile to choose the zone: twenty cities, or search for any other."
+		},
+		{
+			"src": "/apps/watch-setter/manual-05-73cd08fc.webp",
+			"alt": "Moon: The moon, in clicks. Set the disc to full moon or new moon, then advance it that many clicks. Tap the tile to see the moon as it looks from the southern half of the world."
+		},
+		{
+			"src": "/apps/watch-setter/manual-06-b95fc84f.webp",
+			"alt": "Date quickset: Safe now, or Avoid until 3 AM. From 9 PM to 3 AM the date wheel of most watches is engaged, and quicksetting the date can damage the movement."
+		},
+		{
+			"src": "/apps/watch-setter/manual-07-677a932a.webp",
+			"alt": "Little touches: Small things it does. The screen stays on while the app is open. The seconds are checked against Apple’s time server. Light or dark follows the phone’s setting."
+		}
+	],
+	"string-setter": [
+		{
+			"src": "/apps/string-setter/manual-01-0246ef56.webp",
+			"alt": "The screen: The screen is the front of a guitar. Headstock at the top, sound hole and bridge below. Each part is a control."
+		},
+		{
+			"src": "/apps/string-setter/manual-02-22ab9468.webp",
+			"alt": "Picking a string: Tap a peg to tune its string. The peg and its string light up. The pegs sit where they do on a guitar with three a side, so the one you tap is the one you turn."
+		},
+		{
+			"src": "/apps/string-setter/manual-03-72750c8c.webp",
+			"alt": "Swiping: Or swipe to the next string. Anywhere on the guitar. With it on your lap, a swipe is easier than a small peg. It goes round: Chromatic, the six strings from low to high, and Chromatic again."
+		},
+		{
+			"src": "/apps/string-setter/manual-04-2287991a.webp",
+			"alt": "Which way to turn: Pluck the string. The lit word says which way. The needle leans left when the string is flat and right when it’s sharp. Across from it, Tighter or Looser lights up. Under the note is how far off it is, in cents."
+		},
+		{
+			"src": "/apps/string-setter/manual-05-6a1258bc.webp",
+			"alt": "The scale: The scale runs wide and opens up near the mark. Half an octave each way, so a string far out still shows which way to go. Close in, the marks spread and small turns show. A hundred cents is one fret."
+		},
+		{
+			"src": "/apps/string-setter/manual-06-bf2e3461.webp",
+			"alt": "The wrong string: It measures from the string you chose, not the nearest note. An octave out reads as far out, never as in tune. More than a fifth away, the line under the note names what it hears, which is most likely another string."
+		},
+		{
+			"src": "/apps/string-setter/manual-07-3d169774.webp",
+			"alt": "In tune: Within 4 cents, the note turns green. So does the needle, and the phone gives one tap. It taps again only once the string has drifted out and come back."
+		},
+		{
+			"src": "/apps/string-setter/manual-08-dd28c51a.webp",
+			"alt": "Silence: With nothing sounding, the needle rests. A string keeps reading as it fades. About half a second after the sound stops, the reading clears: the needle goes grey and returns to the middle."
+		},
+		{
+			"src": "/apps/string-setter/manual-09-35fd1055.webp",
+			"alt": "Tunings: The menu at the top changes the tuning. Nine, in four groups. The pegs take the new notes, and the choice is kept for next time. Half step down is spelt in flats."
+		},
+		{
+			"src": "/apps/string-setter/manual-10-e92cd966.webp",
+			"alt": "Chromatic: Tap the bridge to read any note. The meter names the nearest note, with its octave, on an even scale of 50 cents each way. The app opens in this mode."
+		},
+		{
+			"src": "/apps/string-setter/manual-11-e76078f4.webp",
+			"alt": "Little touches: Small things it does. The screen stays on while the app is open. It listens only while it’s open. Sound is measured on the phone. Nothing is recorded or sent."
+		},
+		{
+			"src": "/apps/string-setter/manual-12-5782f466.webp",
+			"alt": "Light and dark: The page follows the phone’s setting. Paper in light mode, a warm dark page in dark mode. The green lightens with it."
+		}
+	],
+	"adding-calculator": [
+		{
+			"src": "/apps/adding-calculator/manual-01-3d4d1c93.webp",
+			"alt": "The idea: A calculator shows one number at a time. This one keeps the whole column. Every number stays on its own line, its sign in the margin, the total under the rule."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-02-434c185e.webp",
+			"alt": "Adding: Type a number. Press +. It joins the column and the total moves. ⌫ takes back the last digit you typed."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-03-4e7abf16.webp",
+			"alt": "Subtracting: ± turns the number you’re typing into a minus. The sign shows in the margin straight away. Then + puts it in, and the total goes down."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-04-bd6f436e.webp",
+			"alt": "With nothing typed: The keys act on the last line. + puts the same number in again. ± flips its sign, plus to minus and back."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-05-a05747e7.webp",
+			"alt": "Taking a line out: C takes out the line that’s lit. That’s the newest line, until you touch another one. AC clears the column, the split and anything typed. Neither asks first."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-06-88f441dd.webp",
+			"alt": "Splitting: Type how many, then ÷. One share appears under the total, with the count in the margin. Shares round up to the cent, so together they cover the total. ÷ with nothing typed takes the split off."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-07-97536b9c.webp",
+			"alt": "Copying: Copy takes the figure in orange. The total, or one share while it’s split. Touch the grey figure and it turns orange instead. It’s copied as plain digits, so it pastes into anything."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-08-bf98407c.webp",
+			"alt": "Cents: The decimal points line up. Whole numbers stay whole. Once one number has cents, every figure shows them."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-09-b2adc528.webp",
+			"alt": "Long columns: A long column scrolls. The newest line stays in view. Where there are more lines past the edge, the column fades out."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-10-412d43f5.webp",
+			"alt": "Little touches: Small things it does. A key that can’t do anything yet is dimmed. Here ÷ and ⌫, with nothing typed. The phone taps when a number goes in. It taps again when you copy."
+		},
+		{
+			"src": "/apps/adding-calculator/manual-11-b2963f6b.webp",
+			"alt": "Kept: The column stays until you clear it. It’s saved as you go, so it’s still there after the app closes, and nothing leaves the phone. Light or dark follows the phone’s setting."
+		}
+	],
+	"bare-page": [
+		{
+			"src": "/apps/bare-page/manual-01-5066764e.webp",
+			"alt": "The idea: A notes app opens on a list of notes. This one opens on the page. There is one page. Each Return starts a new line, and a rule is drawn between every two lines."
+		},
+		{
+			"src": "/apps/bare-page/manual-02-e55b4066.webp",
+			"alt": "Keyboard down: The app opens with the keyboard down. The bar works on the whole page. The seven buttons never move. One that can’t act is greyed, not hidden."
+		},
+		{
+			"src": "/apps/bare-page/manual-03-f3c91c10.webp",
+			"alt": "Keyboard up: Tap a line. Now the bar works on that line. The keyboard comes up with the caret where you tapped, and the two rules around the line light up. With text selected, Copy and Share take the selection instead."
+		},
+		{
+			"src": "/apps/bare-page/manual-04-1265211b.webp",
+			"alt": "Adding a line: + starts a new line at the end of the page. The keyboard comes up with the caret on it, so writing is: open the app, tap +, type. Put the keyboard down without typing and the empty line is dropped again."
+		},
+		{
+			"src": "/apps/bare-page/manual-05-b8ecc710.webp",
+			"alt": "Taking a line out: The bin takes out the line the caret is on. With the keyboard down it clears the whole page instead. Neither asks first: Undo lights up and brings it back."
+		},
+		{
+			"src": "/apps/bare-page/manual-06-499944a6.webp",
+			"alt": "Paste, keyboard down: Paste adds the clipboard as a new last line. The page scrolls to show it and the keyboard stays down. It’s the system’s Paste button, so there is no “Allow Paste” question."
+		},
+		{
+			"src": "/apps/bare-page/manual-07-30cc0384.webp",
+			"alt": "Paste, keyboard up: While you write, Paste goes in in place. Right where the caret is, in the line you’re writing. With text selected, it replaces the selection."
+		},
+		{
+			"src": "/apps/bare-page/manual-08-e7988d89.webp",
+			"alt": "The context button: The context button acts on what the line holds. Put the caret on a line and the button shows what it will do. A tap does the first thing in the line."
+		},
+		{
+			"src": "/apps/bare-page/manual-09-48875352.webp",
+			"alt": "Holding it: Hold the button for everything in the line. The list is in the order the line is written, so a tap would have done the top one."
+		},
+		{
+			"src": "/apps/bare-page/manual-10-1a00941e.webp",
+			"alt": "Undo: Undo steps back through every change. A burst of typing, a paste, a deleted line, a cleared page. The arrow is lit while there is something to undo. Fifteen seconds after the last change, or when you leave the app, the history is forgotten."
+		},
+		{
+			"src": "/apps/bare-page/manual-11-b1ef2fac.webp",
+			"alt": "Unfolded: Unfolded, the page has two columns. Lines go left, right, left, right, so you read across a row, then down. Return splits a line in two; Backspace at its start joins it to the one before. The lines after change sides."
+		},
+		{
+			"src": "/apps/bare-page/manual-12-79092d47.webp",
+			"alt": "Little touches: Small things it does. Select across lines and the bin takes out every line the selection touches. The context button lists what all of them hold. Several lines pasted into the line you’re writing join into one. Pasted with the keyboard down, they stay separate lines."
+		},
+		{
+			"src": "/apps/bare-page/manual-13-991daf8c.webp",
+			"alt": "Kept: The page is saved as you write. There is no Save button. The page stays on the phone, and nothing is sent anywhere. Light or dark follows the phone’s setting."
+		}
+	],
+	"timer-rack": [
+		{
+			"src": "/apps/timer-rack/manual-01-bc5033ff.webp",
+			"alt": "The rack: Four hourglasses on one scale. Red, orange, yellow and green: four timers, each running on its own. There are no buttons. You touch the glass itself."
+		},
+		{
+			"src": "/apps/timer-rack/manual-02-cdb3a097.webp",
+			"alt": "Setting: Drag the sand up or down. A glass at rest has a handle on its sand. Drag anywhere on the glass: the sand moves from where it is and never jumps to your finger. The time it’s set to is written in the sand."
+		},
+		{
+			"src": "/apps/timer-rack/manual-03-197e9209.webp",
+			"alt": "The scale: 15 seconds to 24 hours. All four glasses stand on the same scale. It runs up the bottom bulb: the longer the time, the higher the sand. The sand stops only at round times, in bigger steps as the times get longer."
+		},
+		{
+			"src": "/apps/timer-rack/manual-04-b7d8781c.webp",
+			"alt": "Starting: Tap a glass to turn it over. Its sand goes to the top, turns from pale to bright and starts to fall. The time left counts down above the glass, in the colour of its sand: minutes and seconds, or hours and minutes from an hour up."
+		},
+		{
+			"src": "/apps/timer-rack/manual-05-90b21324.webp",
+			"alt": "Stopping: A running glass stops from its upper half. Tap above the neck and the sand drains back down. The glass keeps the time it was set to. A touch below the neck does nothing, so a stray finger on the sand can’t lose a timer."
+		},
+		{
+			"src": "/apps/timer-rack/manual-06-8e45808b.webp",
+			"alt": "Time’s up: The counter shows when it ran out. The glass rings and the phone buzzes. The clock time stays above it, in grey, until you tap the glass. A tap anywhere on it clears it, back to the time it was set to."
+		},
+		{
+			"src": "/apps/timer-rack/manual-07-50d17d68.webp",
+			"alt": "The alarm: Each glass has its own instrument. It plays five times when the glass runs out, with a buzz each time. After a while you know which glass is ringing by its sound. In the app it sounds even with the phone’s silent switch on. Tapping the glass stops it."
+		},
+		{
+			"src": "/apps/timer-rack/manual-08-996ac128.webp",
+			"alt": "With the app closed: A notification names the colour. Under it, the length the glass was set to. It plays that glass’s sound, and follows the phone’s silent and Focus settings. With the app on screen there’s no notification: the glass rings by itself."
+		},
+		{
+			"src": "/apps/timer-rack/manual-09-0fef9b6a.webp",
+			"alt": "Off-screen alarms: The top line says if they’re allowed. iOS asks the first time you start a glass. After that, a tap on the line opens the app’s notification settings. Allow them later and the glasses already running get theirs."
+		},
+		{
+			"src": "/apps/timer-rack/manual-10-1ffd2573.webp",
+			"alt": "Sideways: Turn the phone and it turns too. On its side, the glasses spread across the screen, wider and shorter. The scale and the touches stay the same."
+		},
+		{
+			"src": "/apps/timer-rack/manual-11-9162299b.webp",
+			"alt": "Upside down: It stands upright upside down too. iOS doesn’t turn apps upside down on an iPhone with Face ID. Timer Rack notices the phone is upside down and turns itself round. The status bar goes away while it is."
+		},
+		{
+			"src": "/apps/timer-rack/manual-12-fd6431f7.webp",
+			"alt": "Little touches: Small things it does. The phone ticks at each step as you drag. A running glass can’t be re-set. Stop it first, from its upper half. The screen stays on while a glass is running. Music or a podcast dips while a glass rings."
+		},
+		{
+			"src": "/apps/timer-rack/manual-13-77976856.webp",
+			"alt": "Kept: Timers keep running with the app closed. Come back after a glass has run out and it stays quiet, its counter showing when it finished. Light or dark follows the phone’s setting."
+		}
+	]
+}

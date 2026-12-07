@@ -1,0 +1,282 @@
+{
+	"watch-setter": {
+		"phone": [
+			{
+				"src": "/apps/watch-setter/shot-1-4e4c1800.jpg",
+				"large": "/apps/watch-setter/shot-1-4e4c1800-lg.jpg",
+				"alt": "Every complication, one screen: the countdown to the next minute, the time to set, date, day, month, year, GMT hour and moon phase."
+			},
+			{
+				"src": "/apps/watch-setter/shot-2-73c5fc8b.jpg",
+				"large": "/apps/watch-setter/shot-2-73c5fc8b-lg.jpg",
+				"alt": "GMT hand and moonphase: the GMT tile on New York, and the moon in clicks from full and from new."
+			},
+			{
+				"src": "/apps/watch-setter/shot-3-445384e0.jpg",
+				"large": "/apps/watch-setter/shot-3-445384e0-lg.jpg",
+				"alt": "Flags the quickset danger zone: at 9:56 PM the date quickset line reads Avoid until 3 AM, in red."
+			},
+			{
+				"src": "/apps/watch-setter/shot-4-64f8807e.jpg",
+				"large": "/apps/watch-setter/shot-4-64f8807e-lg.jpg",
+				"alt": "Crown in, on the minute: the dial reads Now."
+			},
+			{
+				"src": "/apps/watch-setter/shot-5-c71262c3.jpg",
+				"large": "/apps/watch-setter/shot-5-c71262c3-lg.jpg",
+				"alt": "Light or dark, like your phone: the same screen in dark mode, the midnight dial."
+			}
+		],
+		"duo": [
+			{
+				"src": "/apps/watch-setter/duo-1-5778f912.jpg",
+				"large": "/apps/watch-setter/duo-1-5778f912-lg.jpg",
+				"alt": "iPhone Duo opened out. Every complication, one screen: the countdown to the next minute, the time to set, date, day, month, year, GMT hour and moon phase."
+			},
+			{
+				"src": "/apps/watch-setter/duo-2-17df8c41.jpg",
+				"large": "/apps/watch-setter/duo-2-17df8c41-lg.jpg",
+				"alt": "iPhone Duo opened out. GMT hand and moonphase: the GMT tile on New York, and the moon in clicks from full and from new."
+			},
+			{
+				"src": "/apps/watch-setter/duo-3-1c8fa94f.jpg",
+				"large": "/apps/watch-setter/duo-3-1c8fa94f-lg.jpg",
+				"alt": "iPhone Duo opened out. Flags the quickset danger zone: at 9:56 PM the date quickset line reads Avoid until 3 AM, in red."
+			},
+			{
+				"src": "/apps/watch-setter/duo-4-fe51a942.jpg",
+				"large": "/apps/watch-setter/duo-4-fe51a942-lg.jpg",
+				"alt": "iPhone Duo opened out. Crown in, on the minute: the dial reads Now."
+			},
+			{
+				"src": "/apps/watch-setter/duo-5-f7093ffc.jpg",
+				"large": "/apps/watch-setter/duo-5-f7093ffc-lg.jpg",
+				"alt": "iPhone Duo opened out. Light or dark, like your phone: the same screen in dark mode, the midnight dial."
+			}
+		]
+	},
+	"string-setter": {
+		"phone": [
+			{
+				"src": "/apps/string-setter/shot-1-91ecf2e7.jpg",
+				"large": "/apps/string-setter/shot-1-91ecf2e7-lg.jpg",
+				"alt": "It says which way to turn: the low E string reads flat, and Tighter is lit."
+			},
+			{
+				"src": "/apps/string-setter/shot-2-76dd63bb.jpg",
+				"large": "/apps/string-setter/shot-2-76dd63bb-lg.jpg",
+				"alt": "Green means you’re done: the A string in tune, its note and the needle in green."
+			},
+			{
+				"src": "/apps/string-setter/shot-3-b82f38e8.jpg",
+				"large": "/apps/string-setter/shot-3-b82f38e8-lg.jpg",
+				"alt": "Nine tunings built in: the tuning menu open, Drop D ticked."
+			},
+			{
+				"src": "/apps/string-setter/shot-4-5744ad82.jpg",
+				"large": "/apps/string-setter/shot-4-5744ad82-lg.jpg",
+				"alt": "Chromatic for anything else: chromatic mode naming the note it hears, G3."
+			},
+			{
+				"src": "/apps/string-setter/shot-5-68f1d456.jpg",
+				"large": "/apps/string-setter/shot-5-68f1d456-lg.jpg",
+				"alt": "Light or dark, like your phone: the high E string in tune, in dark mode."
+			}
+		],
+		"duo": [
+			{
+				"src": "/apps/string-setter/duo-1-089a6be8.jpg",
+				"large": "/apps/string-setter/duo-1-089a6be8-lg.jpg",
+				"alt": "iPhone Duo opened out. It says which way to turn: the low E string reads flat, and Tighter is lit."
+			},
+			{
+				"src": "/apps/string-setter/duo-2-45a38686.jpg",
+				"large": "/apps/string-setter/duo-2-45a38686-lg.jpg",
+				"alt": "iPhone Duo opened out. Green means you’re done: the A string in tune, its note and the needle in green."
+			},
+			{
+				"src": "/apps/string-setter/duo-3-8e8bef99.jpg",
+				"large": "/apps/string-setter/duo-3-8e8bef99-lg.jpg",
+				"alt": "iPhone Duo opened out. Nine tunings built in: the tuning menu open, Drop D ticked."
+			},
+			{
+				"src": "/apps/string-setter/duo-4-c265945a.jpg",
+				"large": "/apps/string-setter/duo-4-c265945a-lg.jpg",
+				"alt": "iPhone Duo opened out. Chromatic for anything else: chromatic mode naming the note it hears, G3."
+			},
+			{
+				"src": "/apps/string-setter/duo-5-b42ebb9a.jpg",
+				"large": "/apps/string-setter/duo-5-b42ebb9a-lg.jpg",
+				"alt": "iPhone Duo opened out. Light or dark, like your phone: the high E string in tune, in dark mode."
+			}
+		]
+	},
+	"adding-calculator": {
+		"phone": [
+			{
+				"src": "/apps/adding-calculator/shot-1-ea674748.jpg",
+				"large": "/apps/adding-calculator/shot-1-ea674748-lg.jpg",
+				"alt": "See every price, stay under budget: six prices in a column, the total under the rule."
+			},
+			{
+				"src": "/apps/adding-calculator/shot-2-c4da08fb.jpg",
+				"large": "/apps/adding-calculator/shot-2-c4da08fb-lg.jpg",
+				"alt": "Spot the one you doubled: the same price twice in the column, one of them picked out."
+			},
+			{
+				"src": "/apps/adding-calculator/shot-3-1e16c280.jpg",
+				"large": "/apps/adding-calculator/shot-3-1e16c280-lg.jpg",
+				"alt": "Need to squeeze? Take one out: one line of the column picked out, ready to remove."
+			},
+			{
+				"src": "/apps/adding-calculator/shot-4-432b33d5.jpg",
+				"large": "/apps/adding-calculator/shot-4-432b33d5-lg.jpg",
+				"alt": "Split it in one tap: a total split four ways, with one share under it."
+			},
+			{
+				"src": "/apps/adding-calculator/shot-5-e47cb4af.jpg",
+				"large": "/apps/adding-calculator/shot-5-e47cb4af-lg.jpg",
+				"alt": "Light or dark, like your phone: a column in dark mode."
+			}
+		],
+		"duo": [
+			{
+				"src": "/apps/adding-calculator/duo-1-07aeda1d.jpg",
+				"large": "/apps/adding-calculator/duo-1-07aeda1d-lg.jpg",
+				"alt": "iPhone Duo opened out. See every price, stay under budget: six prices in a column, the total under the rule."
+			},
+			{
+				"src": "/apps/adding-calculator/duo-2-8ef4f6da.jpg",
+				"large": "/apps/adding-calculator/duo-2-8ef4f6da-lg.jpg",
+				"alt": "iPhone Duo opened out. Spot the one you doubled: the same price twice in the column, one of them picked out."
+			},
+			{
+				"src": "/apps/adding-calculator/duo-3-31ad9846.jpg",
+				"large": "/apps/adding-calculator/duo-3-31ad9846-lg.jpg",
+				"alt": "iPhone Duo opened out. Need to squeeze? Take one out: one line of the column picked out, ready to remove."
+			},
+			{
+				"src": "/apps/adding-calculator/duo-4-f52379e1.jpg",
+				"large": "/apps/adding-calculator/duo-4-f52379e1-lg.jpg",
+				"alt": "iPhone Duo opened out. Split it in one tap: a total split four ways, with one share under it."
+			},
+			{
+				"src": "/apps/adding-calculator/duo-5-d5338342.jpg",
+				"large": "/apps/adding-calculator/duo-5-d5338342-lg.jpg",
+				"alt": "iPhone Duo opened out. Light or dark, like your phone: a column in dark mode."
+			}
+		]
+	},
+	"bare-page": {
+		"phone": [
+			{
+				"src": "/apps/bare-page/shot-1-641224a7.jpg",
+				"large": "/apps/bare-page/shot-1-641224a7-lg.jpg",
+				"alt": "The quickest way to take a note: one page of short lines, a fine rule between each."
+			},
+			{
+				"src": "/apps/bare-page/shot-2-8b2a128e.jpg",
+				"large": "/apps/bare-page/shot-2-8b2a128e-lg.jpg",
+				"alt": "Tap + and type: a new last line being typed, the keyboard up."
+			},
+			{
+				"src": "/apps/bare-page/shot-3-057e89ae.jpg",
+				"large": "/apps/bare-page/shot-3-057e89ae-lg.jpg",
+				"alt": "Tap and call, write, find or schedule: the cursor on a line with a phone number, the context button lit."
+			},
+			{
+				"src": "/apps/bare-page/shot-4-2130dc87.jpg",
+				"large": "/apps/bare-page/shot-4-2130dc87-lg.jpg",
+				"alt": "Tap and your clipboard becomes a new line: an address pasted as the last line of the page."
+			},
+			{
+				"src": "/apps/bare-page/shot-5-c8893be4.jpg",
+				"large": "/apps/bare-page/shot-5-c8893be4-lg.jpg",
+				"alt": "Tap and copy, share or delete a line or the page: one line outlined while writing, the whole page outlined while reading."
+			},
+			{
+				"src": "/apps/bare-page/shot-6-0242ac68.jpg",
+				"large": "/apps/bare-page/shot-6-0242ac68-lg.jpg",
+				"alt": "Dark mode available: the page in dark mode."
+			}
+		],
+		"duo": [
+			{
+				"src": "/apps/bare-page/duo-1-c882d91d.jpg",
+				"large": "/apps/bare-page/duo-1-c882d91d-lg.jpg",
+				"alt": "iPhone Duo opened out. The quickest way to take a note: one page of short lines, a fine rule between each."
+			},
+			{
+				"src": "/apps/bare-page/duo-2-14e71538.jpg",
+				"large": "/apps/bare-page/duo-2-14e71538-lg.jpg",
+				"alt": "iPhone Duo opened out. Tap + and type: a new last line being typed, the keyboard up."
+			},
+			{
+				"src": "/apps/bare-page/duo-3-e2363399.jpg",
+				"large": "/apps/bare-page/duo-3-e2363399-lg.jpg",
+				"alt": "iPhone Duo opened out. Tap and call, write, find or schedule: the cursor on a line with a phone number, the context button lit."
+			},
+			{
+				"src": "/apps/bare-page/duo-4-6ac8e8cf.jpg",
+				"large": "/apps/bare-page/duo-4-6ac8e8cf-lg.jpg",
+				"alt": "iPhone Duo opened out. Tap and your clipboard becomes a new line: an address pasted as the last line of the page."
+			},
+			{
+				"src": "/apps/bare-page/duo-5-12d5c295.jpg",
+				"large": "/apps/bare-page/duo-5-12d5c295-lg.jpg",
+				"alt": "iPhone Duo opened out. Tap and copy, share or delete a line or the page: one line outlined while writing, the whole page outlined while reading."
+			},
+			{
+				"src": "/apps/bare-page/duo-6-a8efffc3.jpg",
+				"large": "/apps/bare-page/duo-6-a8efffc3-lg.jpg",
+				"alt": "iPhone Duo opened out. Dark mode available: the page in dark mode."
+			}
+		]
+	},
+	"timer-rack": {
+		"phone": [
+			{
+				"src": "/apps/timer-rack/shot-1-03ea9c70.jpg",
+				"large": "/apps/timer-rack/shot-1-03ea9c70-lg.jpg",
+				"alt": "A timer for each pot: three glasses running, the time left above each, and a fourth set to 5 minutes."
+			},
+			{
+				"src": "/apps/timer-rack/shot-2-26151e34.jpg",
+				"large": "/apps/timer-rack/shot-2-26151e34-lg.jpg",
+				"alt": "See which one is done: the red glass finished at 9:38 AM while two others keep running."
+			},
+			{
+				"src": "/apps/timer-rack/shot-3-fcc15dae.jpg",
+				"large": "/apps/timer-rack/shot-3-fcc15dae-lg.jpg",
+				"alt": "Set it with one drag: four glasses set to 1 minute, 5 minutes, 15 minutes and 1 hour."
+			},
+			{
+				"src": "/apps/timer-rack/shot-4-5d24ae45.jpg",
+				"large": "/apps/timer-rack/shot-4-5d24ae45-lg.jpg",
+				"alt": "Light or dark, like your phone: the rack in light mode."
+			}
+		],
+		"duo": [
+			{
+				"src": "/apps/timer-rack/duo-1-05be42f6.jpg",
+				"large": "/apps/timer-rack/duo-1-05be42f6-lg.jpg",
+				"alt": "iPhone Duo opened out. A timer for each pot: three glasses running, the time left above each, and a fourth set to 5 minutes."
+			},
+			{
+				"src": "/apps/timer-rack/duo-2-9aca8b42.jpg",
+				"large": "/apps/timer-rack/duo-2-9aca8b42-lg.jpg",
+				"alt": "iPhone Duo opened out. See which one is done: the red glass finished at 9:38 AM while two others keep running."
+			},
+			{
+				"src": "/apps/timer-rack/duo-3-38729981.jpg",
+				"large": "/apps/timer-rack/duo-3-38729981-lg.jpg",
+				"alt": "iPhone Duo opened out. Set it with one drag: four glasses set to 1 minute, 5 minutes, 15 minutes and 1 hour."
+			},
+			{
+				"src": "/apps/timer-rack/duo-4-0a30f8ce.jpg",
+				"large": "/apps/timer-rack/duo-4-0a30f8ce-lg.jpg",
+				"alt": "iPhone Duo opened out. Light or dark, like your phone: the rack in light mode."
+			}
+		]
+	}
+}

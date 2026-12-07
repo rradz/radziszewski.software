@@ -1,0 +1,20 @@
+---
+// An app's manual: the pages made by its walkthrough (apps/<App>/AppStore/walkthrough in the apps folder),
+// brought in by scripts/manuals.py. Each page's words are its alt text.
+import Gallery from './Gallery.astro';
+import manuals from '../data/manuals.json';
+
+const { app } = Astro.props as { app: keyof typeof manuals };
+
+const pages = manuals[app].map((page, i) => ({
+	id: `manual-${i + 1}`,
+	src: page.src,
+	large: page.src,
+	alt: page.alt,
+	size: [1270, 760] as [number, number],
+	largeSize: [1270, 760] as [number, number],
+}));
+---
+
+<Gallery shots={pages} wide />
+<p><small>{pages.length} pages. Swipe along them, or tap one to see it full size.</small></p>

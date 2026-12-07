@@ -1,0 +1,46 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Manual from '../../../components/Manual.astro';
+---
+
+<Base title="String Setter support" description="How to use String Setter, and how to get help.">
+	<h1>String Setter support</h1>
+	<p>String Setter is a single screen, shaped like a guitar, for tuning one.</p>
+
+	<Manual app="string-setter" />
+
+	<p>
+		<strong>Tuning</strong> at the top picks the tuning: standard, half and full step down, drop D and C, open E, D
+		and G, and DADGAD. The pegs relabel to match.
+	</p>
+	<p>
+		<strong>Pegs</strong> choose the string to tune; a swipe anywhere on the guitar moves to the next one. Pluck the
+		string and read the sound hole: the needle shows where the string is, flat to the left and sharp to the right,
+		and the label across from it says which way to turn: <strong>Tighter</strong> when the string is low,
+		<strong>Looser</strong> when it is high. The scale spreads out near the mark, so the needle moves fast while the
+		string is far off and slows down as it gets close. Within 4 cents the note turns green and the phone gives one
+		tap.
+	</p>
+	<p>
+		A string an octave away, or more than a fifth off, is called out as the note heard (“Hearing D3”), so a string in
+		the wrong octave never shows as in tune.
+	</p>
+	<p>
+		<strong>Chromatic</strong> on the bridge names any note you play, octave included, with the needle reading flat
+		and sharp.
+	</p>
+	<p>
+		Phone microphones hear little of the lowest strings, so let other strings stop ringing before you tune,
+		especially one an octave away from the string you are on.
+	</p>
+	<p>
+		The screen stays on while the app is open, and it listens only while it’s open. Light or dark follows your
+		phone’s setting.
+	</p>
+
+	<p>Requires an iPhone with iOS 26 or later.</p>
+
+	<h2>Contact</h2>
+	<p>Questions or problems: <a href="mailto:rafal@radziszewski.software">rafal@radziszewski.software</a></p>
+	<p>See also the <a href="/apps/string-setter/privacy/">privacy policy</a>.</p>
+</Base>

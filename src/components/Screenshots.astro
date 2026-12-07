@@ -1,0 +1,30 @@
+---
+// An app's App Store screenshots, captions included (brought in by scripts/screenshots.py), with a switch between
+// the iPhone set and the iPhone Duo set. The switch is two radio buttons and CSS: see ".shots" in global.css.
+// The slot is a line about the unfolded layout, shown under the Duo set.
+import Gallery from './Gallery.astro';
+import screenshots from '../data/screenshots.json';
+
+const { app } = Astro.props as { app: keyof typeof screenshots };
+
+const set = (kind: 'phone' | 'duo', size: [number, number], largeSize: [number, number]) =>
+	screenshots[app][kind].map((shot, i) => ({ id: `shot-${kind}-${i + 1}`, ...shot, size, largeSize }));
+
+const phone = set('phone', [480, 1044], [828, 1800]);
+const duo = set('duo', [1044, 734], [1800, 1266]);
+---
+
+<div class="shots">
+	<fieldset>
+		<legend>Screenshots</legend>
+		<label><input type="radio" name="shots" value="phone" checked> iPhone</label>
+		<label><input type="radio" name="shots" value="duo"> iPhone Duo</label>
+	</fieldset>
+	<div class="phone">
+		<Gallery shots={phone} />
+	</div>
+	<div class="duo">
+		<Gallery shots={duo} />
+		<p><small><slot /></small></p>
+	</div>
+</div>

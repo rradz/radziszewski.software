@@ -11,10 +11,11 @@ interface Shot {
 	largeSize: [number, number];
 }
 
-const { shots } = Astro.props as { shots: Shot[] };
+// wide: landscape pages that fill the strip one at a time (the manual), instead of tall screenshots side by side.
+const { shots, wide = false } = Astro.props as { shots: Shot[]; wide?: boolean };
 ---
 
-<ul role="list" class="gallery">
+<ul role="list" class:list={['gallery', { wide }]}>
 	{
 		shots.map((shot) => (
 			<li>
@@ -27,7 +28,7 @@ const { shots } = Astro.props as { shots: Shot[] };
 </ul>
 {
 	shots.map((open) => (
-		<ul popover class="lightbox" id={open.id}>
+		<ul popover class:list={['lightbox', { wide }]} id={open.id}>
 			{shots.map((shot) => (
 				<li tabindex="-1" autofocus={shot === open}>
 					<button type="button" popovertarget={open.id} popovertargetaction="hide" aria-label="Close">

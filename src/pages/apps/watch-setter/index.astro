@@ -1,74 +1,43 @@
 ---
+// The words are the App Store listing's (../apps/<App>/AppStore/PITCH.md): subtitle, then the description, its pitch
+// line in bold. Change them there first.
 import Base from '../../../layouts/Base.astro';
-import Gallery from '../../../components/Gallery.astro';
+import Screenshots from '../../../components/Screenshots.astro';
+import Manual from '../../../components/Manual.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'watch-setter')!;
-
-const shots = [
-	['1-main', 'The whole screen on a paper dial: the countdown, the time to set, date, day, month, year, GMT hour and moon phase.'],
-	['2-gmt-moon', 'The GMT hand’s hour in New York and the moon disc’s clicks past full and new moon.'],
-	['3-quickset', 'Late evening: the date quickset line in red, Avoid until 3 AM.'],
-	['4-now', 'The countdown at zero: Now, the moment to push the crown in.'],
-	['5-dark', 'The same screen in dark mode: a midnight dial with gold values.'],
-];
-
-const duoShots = [
-	['1-main', 'iPhone Duo opened out: the countdown on the left, every value on the right.'],
-	['2-gmt-moon', 'iPhone Duo opened out: the GMT hand on New York.'],
-	['3-quickset', 'iPhone Duo opened out: the date quickset line in red, Avoid until 3 AM.'],
-	['4-now', 'iPhone Duo opened out: the countdown at zero, Now.'],
-	['5-dark', 'iPhone Duo opened out: the midnight dial in dark mode.'],
-];
-
-const phone = shots.map(([file, alt]) => ({
-	id: `shot-${file}`,
-	src: `/apps/watch-setter/${file}-b11.jpg`,
-	large: `/apps/watch-setter/${file}-b11-lg.jpg`,
-	alt,
-	size: [480, 1044] as [number, number],
-	largeSize: [828, 1800] as [number, number],
-}));
-
-const duo = duoShots.map(([file, alt]) => ({
-	id: `shot-duo-${file}`,
-	src: `/apps/watch-setter/duo-${file}-b11.jpg`,
-	large: `/apps/watch-setter/duo-${file}-b11-lg.jpg`,
-	alt,
-	size: [1044, 734] as [number, number],
-	largeSize: [1800, 1266] as [number, number],
-}));
 ---
 
-<Base title={app.name} description="For mechanical watch owners. Every complication, set from one screen: the time to the minute, the full calendar, the GMT hand and the moonphase.">
+<Base title={app.name} description="Every complication, set from one screen: the time to the minute, the full calendar, the GMT hand and the moonphase. Whatever your watch carries.">
 	<h1>{app.name}</h1>
+	<p class="subtitle">{app.subtitle}</p>
 	<p>
 		<img src="/apps/watch-setter/icon-b10.png" alt="" width="96" height="96">
 	</p>
 	<p>Watch Setter is a setting companion for mechanical watch owners.</p>
-	<p>
-		Every complication, set from one screen. Hours and minutes, date, day, month, year, GMT hand, moonphase:
-		whatever your watch carries, its correct reading is in front of you.
-	</p>
+	<p><strong>Every complication, set from one screen.</strong> Hours and minutes, date, day, month, year, GMT hand, moonphase: whatever your watch carries, its correct reading is in front of you.</p>
+	<dl>
+		<dt>Time</dt>
+		<dd>A countdown to the next full minute and the time to set the hands to. Push the crown in at zero; haptic taps mark the final seconds.</dd>
+		<dt>Calendar</dt>
+		<dd>The date, day, month and year, and the year’s place in the leap-year cycle, for a perpetual calendar.</dd>
+		<dt>GMT</dt>
+		<dd>The hour for the 24-hour hand, in any time zone.</dd>
+		<dt>Moonphase</dt>
+		<dd>The number of clicks past the last new or full moon, for either hemisphere.</dd>
+		<dt>Quickset</dt>
+		<dd>A warning through the danger zone, the hours when the date change is engaged and a quick correction can damage the movement.</dd>
+	</dl>
+	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<Gallery shots={phone} />
+	<Screenshots app="watch-setter">On an unfolded phone the countdown and the values sit side by side.</Screenshots>
 
-	<p><small>On an unfolded phone the countdown and the values sit side by side.</small></p>
-	<Gallery shots={duo} />
-
-	<dl>
-		<dt>Time</dt>
-		<dd>A countdown to the next full minute and the time to set the hands to. Push the crown in at zero; haptic taps mark the final seconds. The clock is checked against Apple’s time server.</dd>
-		<dt>Calendar, GMT and moonphase</dt>
-		<dd>The date, day, month and year, with the year’s place in the leap-year cycle for a perpetual calendar; the hour for the 24-hour hand, in any time zone; the number of clicks past the last new or full moon, for either hemisphere.</dd>
-		<dt>Quickset</dt>
-		<dd>A warning through the danger zone, 9 PM to 3 AM, when the date change is engaged and a quick correction can damage the movement.</dd>
-	</dl>
-
-	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
+	<h2>Manual</h2>
+	<Manual app="watch-setter" />
 
 	<p><a href="/apps/watch-setter/support/">Support</a> · <a href="/apps/watch-setter/privacy/">Privacy policy</a></p>
 </Base>

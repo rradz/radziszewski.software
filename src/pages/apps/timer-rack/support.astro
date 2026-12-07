@@ -1,0 +1,56 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Manual from '../../../components/Manual.astro';
+---
+
+<Base title="Timer Rack support" description="How to use Timer Rack, and how to get help.">
+	<h1>Timer Rack support</h1>
+	<p>
+		Timer Rack is four hourglasses side by side: red, orange, yellow and green. The colour is how you tell them
+		apart, on the screen and in a notification when the app is closed (“Red: time’s up”). So it helps to give each
+		thing its own glass, for example red for the oven and green for the call.
+	</p>
+
+	<Manual app="timer-rack" />
+
+	<p>
+		The ruler on the left serves all four: 15 seconds at the bottom, 24 hours at the top. The marks get closer
+		together as the times get longer.
+	</p>
+	<p>
+		<strong>Set a time:</strong> a glass that can be set has a handle on its sand. Drag up or down anywhere on the
+		glass. The sand rises or falls along the ruler and stops on round times. The set time is written in the sand.
+	</p>
+	<p>
+		<strong>Start:</strong> tap the glass. It turns over, the sand starts to fall, and the time left counts down
+		above it.
+	</p>
+	<p>
+		<strong>Stop:</strong> tap the upper half of a running glass. It goes back to its set time. A tap lower down does
+		nothing, so a stray touch can’t lose a timer.
+	</p>
+	<p>
+		<strong>When it runs out:</strong> the glass rings five times and shows the time it finished. Each glass has its
+		own instrument, so in time you know which one it is by ear. Tap the glass to clear it. In the app the alarm
+		plays even with the silent switch on.
+	</p>
+	<p>
+		<strong>Off-screen alarms:</strong> the line at the top says whether Timer Rack can alert you while the app is
+		closed. Its Turn on or Turn off opens the app’s notification settings. While they’re on, a notification names
+		the glass by its colour, plays that glass’s sound and follows your silent and Focus settings.
+	</p>
+	<p>
+		Timers keep running when you leave the app or it closes. The screen stays on while any glass is running or
+		waiting to be cleared.
+	</p>
+	<p>
+		Timer Rack turns with the phone, whichever way you hold it. On an iPhone Duo opened out, the same four glasses
+		fill the wider screen. Light or dark follows your phone’s setting.
+	</p>
+
+	<p>Requires an iPhone with iOS 26 or later.</p>
+
+	<h2>Contact</h2>
+	<p>Questions or problems: <a href="mailto:rafal@radziszewski.software">rafal@radziszewski.software</a></p>
+	<p>See also the <a href="/apps/timer-rack/privacy/">privacy policy</a>.</p>
+</Base>

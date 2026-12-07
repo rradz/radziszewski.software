@@ -16,6 +16,6 @@ import { apps } from '../../data/apps';
 
 	<h2>Apps</h2>
 	<ul>
-		{apps.map((app) => <li><a href={`/apps/${app.slug}/`}>{app.name}</a> — {app.tagline}</li>)}
+		{apps.map((app) => <li><a href={`/apps/${app.slug}/`}>{app.name}</a> — {app.subtitle}</li>)}
 	</ul>
 </Base>

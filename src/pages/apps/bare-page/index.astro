@@ -1,62 +1,37 @@
 ---
+// The words are the App Store listing's (../apps/<App>/AppStore/PITCH.md): subtitle, then the description, its pitch
+// line in bold. Change them there first.
 import Base from '../../../layouts/Base.astro';
-import Gallery from '../../../components/Gallery.astro';
+import Screenshots from '../../../components/Screenshots.astro';
+import Manual from '../../../components/Manual.astro';
 import { apps } from '../../../data/apps';
 
 const app = apps.find((a) => a.slug === 'bare-page')!;
-
-const shots = [
-	['1-page', 'A page of eight lines separated by fine rules: a gate code, an amount owed, groceries, a parking spot.'],
-	['2-add', 'A new line being written at the end, the rule above it lit.'],
-	['3-line', 'A tap just after $42.50: the caret there and that line’s rules lit.'],
-	['4-dark', 'The same page in dark mode.'],
-	['5-empty', 'The empty page you start with.'],
-];
-
-const duoShots = [
-	['1-page', 'iPhone Duo opened out: lines taking turns left and right, read across and down.'],
-	['2-add', 'iPhone Duo opened out: a new line being written at the end.'],
-	['3-line', 'iPhone Duo opened out: a line being edited in place.'],
-	['4-dark', 'iPhone Duo opened out, dark mode.'],
-	['5-empty', 'iPhone Duo opened out: the empty page.'],
-];
-
-const phone = shots.map(([file, alt]) => ({
-	id: `shot-${file}`,
-	src: `/apps/bare-page/${file}-b12.jpg`,
-	large: `/apps/bare-page/${file}-b12-lg.jpg`,
-	alt,
-	size: [480, 1044] as [number, number],
-	largeSize: [828, 1800] as [number, number],
-}));
-
-const duo = duoShots.map(([file, alt]) => ({
-	id: `shot-duo-${file}`,
-	src: `/apps/bare-page/duo-${file}-b12.jpg`,
-	large: `/apps/bare-page/duo-${file}-b12-lg.jpg`,
-	alt,
-	size: [1044, 734] as [number, number],
-	largeSize: [1800, 1266] as [number, number],
-}));
 ---
 
-<Base title={app.name} description="One page for the small stuff. Open it, tap +, write. No folders, no titles, no list of notes.">
+<Base title={app.name} description="The quickest way to take a note: tap + and type. A number, address or date in it is one tap from a call, Maps or your calendar. No list of notes, no titles.">
 	<h1>{app.name}</h1>
+	<p class="subtitle">{app.subtitle}</p>
 	<p>
 		<img src="/apps/bare-page/icon-b12.png" alt="" width="96" height="96">
 	</p>
-	<p>A gate code. Where you parked. The $42.50 you owe a friend. Small things, worth writing down, not worth a whole note.</p>
-	<p>Bare Page opens on your page. No list of notes, no folders, no titles. Tap + and write.</p>
-	<p>It’s all plain text. Each Return starts a new line, with a fine rule between it and the last, so the page reads like a list. Tap a line to change it, delete it once it’s done, or copy it and paste it anywhere.</p>
-	<p>Your page stays on your phone. Nothing is collected.</p>
+	<p>Bare Page is a notepad for busy people.</p>
+	<p><strong>The quickest way to take a note.</strong> The app opens on your page: tap + and you’re typing. No list of notes to pick from, no new note to make, no title.</p>
+	<ul>
+		<li>A number, address, email or date in a note is one tap from calling, Maps, Mail or your calendar.</li>
+		<li>Everything goes on that one page, a line each, so there’s nothing to file and nothing to find.</li>
+		<li>Tap a line to change it. Done with it? Delete it.</li>
+	</ul>
+	<p>Your page stays on your phone.</p>
+	<p>Radziszewski Software apps don’t track you, don’t collect your data and never call home.</p>
 	<p>
 		{app.appStoreUrl ? <a href={app.appStoreUrl}>Get it on the App Store</a> : 'Coming soon to the App Store.'}
 	</p>
 
-	<Gallery shots={phone} />
+	<Screenshots app="bare-page">On an unfolded phone the lines take turns left and right, and you write in place.</Screenshots>
 
-	<p><small>On an unfolded phone the lines take turns left and right, and you write in place.</small></p>
-	<Gallery shots={duo} />
+	<h2>Manual</h2>
+	<Manual app="bare-page" />
 
 	<p><a href="/apps/bare-page/support/">Support</a> · <a href="/apps/bare-page/privacy/">Privacy policy</a></p>
 </Base>
